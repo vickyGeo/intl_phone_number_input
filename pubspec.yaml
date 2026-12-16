@@ -4,14 +4,16 @@ version: 0.7.6
 homepage: https://github.com/natintosh/intl-phone-number-input
 
 environment:
-  sdk: ">=3.0.2 <4.0.0"
+  sdk: ">=3.13.0 <4.0.0"
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.14.0
 
   dlibphonenumber: ^1.1.17
-  equatable: ^2.0.5
+  equatable: ^3.0.0
 
 dev_dependencies:
   flutter_test:
